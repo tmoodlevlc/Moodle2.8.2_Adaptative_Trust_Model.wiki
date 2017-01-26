@@ -1,5 +1,8 @@
 Welcome to the Moodle2.8.2_Adaptative_Trust_Model wiki!
 
+Virtual Learning Communities 1: [[Go](http://tmoodle2.lachamba.ec)]
+Virtual Learning Communities 2: [[Go](http://lachamba.ec/tmoodle/course/view.php?id=4)]
+
 Watch YouTube Playlist: [[Go](https://www.youtube.com/playlist?list=PL94Dd9X_OpL4gjOMd2rEvd1pgV-iJNYEG)]
 
 Technical Report 3: Evaluation v 1.0, Nov 2016 [[Download](https://www.dropbox.com/s/holl8wtipaw3jxz/TechnicalReport-V3Nov16.pdf?dl=0)]
