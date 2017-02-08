@@ -1,4 +1,4 @@
-Welcome to the Moodle2.8.2_Adaptative_Trust_Model wiki!
+Welcome to the TMoodle v1.0, Moodle2.8.2_Adaptative_Trust_Model wiki!
 
 Virtual Learning Communities 1: [[Go](http://tmoodle2.lachamba.ec)]
 
