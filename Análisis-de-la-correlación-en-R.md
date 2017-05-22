@@ -1,4 +1,4 @@
-`# Tesis Doctoral - UPV/EHU
+# Tesis Doctoral - UPV/EHU
 # Cálculo de la significancia de r mediante el estadístico-t y la funcion cor.test()
 
 # generamos los vectores Nivel de confianza y Nota para CVA-1
@@ -48,4 +48,4 @@ cat("valor de la p para el estadístico-t: ", ptr)
 # generamos los vectores Nivel de confianza y Nota para CVA-2
 #nivelC <- c(0.51,0.90,0.75,0.55,0.65,0.60,0.80)
 #nota <- c(7,9,8,8,8,9,10)
-(cor.test(nivelC, nota))`
+(cor.test(nivelC, nota))
