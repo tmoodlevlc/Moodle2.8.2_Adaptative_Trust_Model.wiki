@@ -1,4 +1,4 @@
-Conjuntos de datasets que se usaron para la experimentación.
+Conjuntos de datasets para la experimentación.
 
 Dataset 1: Correlación de variables, nivel de confianza vs nota final. [(ver dataset)](https://www.dropbox.com/s/t60312z9nlbzggk/Correlacion-NivelConfianza-Notas-9.xlsx?dl=0)
 
