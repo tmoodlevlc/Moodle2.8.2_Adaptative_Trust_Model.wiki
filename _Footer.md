@@ -1,2 +1,2 @@
 Research project: "Proposed a Trust Model for Virtual Learning Communities"
-By: UNL and GALAN - UPV/EHU 
+By: SENESCYT, UNL and GaLan-UPV/EHU 
