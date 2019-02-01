@@ -12,6 +12,10 @@ Technical Report 2: Software Engineering v 1.0, May 2016 [[Download](https://www
 
 Technical Report 1: LMS v 1.0, Jun 2016 [[Download](https://www.dropbox.com/s/y3jf5nx6bafzn3o/TechnicalReport-V1Jun16.pdf?dl=0)]
 
-PhD Thesis, Jul 2017 
+PhD Thesis, Jun 2017 [[Go](https://www.researchgate.net/publication/318216627_Propuesta_de_un_Modelo_de_Confianza_para_Comunidades_Virtuales_de_Aprendizaje)]
+
+PhD Thesis beamer, Jul 2017 [[Go](https://es.slideshare.net/lachamba/transparencias-defensa-de-tesis-doctoral-upvehu-2017)]
+
+PhD Thesis video disertation, Jul 2017 [[Go](https://www.youtube.com/watch?v=CiDcV_u8DWE&list=PLXHJR64Khb3B29F9b_ADUSpRK5wZoJQ1N)] 
 
 Datasets to experimental setup: [Go](https://github.com/tmoodlevlc/Moodle2.8.2_Adaptative_Trust_Model/wiki/Datasets)
