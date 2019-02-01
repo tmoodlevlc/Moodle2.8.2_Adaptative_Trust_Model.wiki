@@ -12,4 +12,6 @@ Technical Report 2: Software Engineering v 1.0, May 2016 [[Download](https://www
 
 Technical Report 1: LMS v 1.0, Jun 2016 [[Download](https://www.dropbox.com/s/y3jf5nx6bafzn3o/TechnicalReport-V1Jun16.pdf?dl=0)]
 
+PhD Thesis, Jul 2017 
+
 Datasets to experimental setup: [Go](https://github.com/tmoodlevlc/Moodle2.8.2_Adaptative_Trust_Model/wiki/Datasets)
